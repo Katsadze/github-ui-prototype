@@ -1,0 +1,156 @@
+*{
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #FFFAF0;
+    color: #292421;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    text-align: left;
+    margin: 0;
+}
+
+h1 {
+    color: #FFFFFF;
+    background-color: #8B1E2D;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    text-align: center;
+    text-transform: none;
+}
+
+h2{
+    color: #8B1E2D;
+    background-color: transparent;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 1.3;
+    text-align: left;
+    border-bottom: 2px solid #D7A66B;
+}
+
+h3 {
+    color: #63313A;
+    background-color: transparent;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 1.3;
+    text-align: left;
+}
+
+p {
+    color: #292421;
+    background-color: transparent;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.6;
+    letter-spacing: 0;
+    text-align: left;
+    text-decoration: none;
+}
+
+a {
+    color: #8B1E2D;
+    background-color: transparent;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    font-style: normal;
+    text-decoration: underline;
+    text-align: left;
+}
+
+nav {
+    background-color: #8B1E2D;
+}
+
+nav a {
+    color: #FFFFFF;
+    background-color: transparent;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    text-align: center;
+}
+
+nav a:hover {
+    color: #FFDCA8;
+}
+
+button {
+    color: #FFFFFF;
+    background-color: #8B1E2D;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    font-style: normal;
+    text-decoration: none;
+    text-align: center;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5F1420;
+}
+
+.price,
+.highlight {
+    color: #8B1E2D;
+    background-color: #F4E6D3;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 0;
+    text-align: left;
+    text-decoration: none;
+    text-transform: none;
+}
+
+footer {
+    color: #FFFFFF;
+    background-color: #292421;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+    padding: 18px;
+}
+
+footer p {
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: center;
+}
+
+p span {
+    font-style: oblique;
+    font-size: larger;
+}
